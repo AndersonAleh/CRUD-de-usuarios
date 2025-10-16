@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj": {}
+    "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj": {}
   },
   "projects": {
-    "D:\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj": {
+    "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj",
+        "projectUniqueName": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj",
         "projectName": "ExoApi",
-        "projectPath": "D:\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj",
+        "projectPath": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\ExoApi.csproj",
         "packagesPath": "C:\\Users\\Anderson Noot\\.nuget\\packages\\",
-        "outputPath": "D:\\Desktop\\ExoApi\\ExoApi\\obj\\",
+        "outputPath": "C:\\Users\\Anderson Noot\\Desktop\\ExoApi\\ExoApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
